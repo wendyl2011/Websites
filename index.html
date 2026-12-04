@@ -7,7 +7,7 @@
     <meta name="description" content="A simple place for Cupertino High School students to report and find lost belongings.">
     <title>Lost and Found · Cupertino High School</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="app.js" defer></script>
+    <script src="app.js?v=4" defer></script>
   </head>
   <body>
     <header class="site-header" id="top">
@@ -52,80 +52,201 @@
               <div class="map-ground" aria-hidden="true"></div>
               <div class="map-park park-west" aria-hidden="true"></div>
               <div class="map-park park-center" aria-hidden="true"></div>
-              <div class="map-quad" aria-label="Cupertino High School quad with redwood grove seating and curved planters">
-                <span class="quad-title">THE QUAD</span>
-                <span class="quad-grove grove-one" aria-hidden="true"></span>
-                <span class="quad-grove grove-two" aria-hidden="true"></span>
-                <span class="quad-grove grove-three" aria-hidden="true"></span>
-                <span class="quad-seatwall" aria-hidden="true"></span>
-                <span class="quad-planter" aria-hidden="true"></span>
-              </div>
-              <div class="map-street street-south">FINCH AVE</div>
-              <div class="map-street street-north">TILSON AVE</div>
-              <div class="map-street street-west">STEVENS CREEK BLVD</div>
               <div class="map-blocks" id="map-buildings">
-                <button class="map-building" type="button" data-location="6200s Building" aria-label="6200s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>6200</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="7200s Building" aria-label="7200s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>7200</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="500s Building" aria-label="500s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>500</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="900s Building" aria-label="900s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>900</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="400s Building" aria-label="400s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>400</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="300s Building" aria-label="300s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>300</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="200s Building" aria-label="200s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>200</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="100s Building" aria-label="100s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>100</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="700s Building" aria-label="700s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>700</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="800s Building" aria-label="800s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>800</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="600s Building" aria-label="600s Building">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>600</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="Wagon Wheel" aria-label="Wagon Wheel">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>Wagon Wheel</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="Dance" aria-label="Dance">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>Dance</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="Girls' Lockers" aria-label="Girls' Lockers">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>Lockers</strong><i class="building-count"></i></span>
-                </button>
-                <button class="map-building" type="button" data-location="Gym" aria-label="Gym">
-                  <span class="building-shadow" aria-hidden="true"></span><span class="building-front" aria-hidden="true"></span><span class="building-side" aria-hidden="true"></span>
-                  <span class="building-roof"><strong>Gym</strong><i class="building-count"></i></span>
-                </button>
+                <button class="map-building" type="button" data-location="6200s Building" aria-label="6200s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>6200</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="7200s Building" aria-label="7200s and 7000 front rooms"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>7200</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="500s Building" aria-label="500s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>500</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="900s Building" aria-label="900s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>900</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="400s Building" aria-label="400s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>400</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="300s Building" aria-label="300s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>300</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="200s Building" aria-label="200s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>200</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="100s Building" aria-label="100s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>100</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="700s Building" aria-label="700s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>700</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="800s Building" aria-label="800s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>800</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="600s Building" aria-label="600s Building"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>600</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="Wagon Wheel" aria-label="Wagon Wheel"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>Wagon Wheel</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="Girls' Lockers" aria-label="Girls' Lockers"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>Lockers</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="Gym" aria-label="Gym"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>Gym</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="Cafeteria" aria-label="Cafeteria"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>Cafeteria</strong><i class="building-count"></i></span></button>
+                <button class="map-building" type="button" data-location="Main Office" aria-label="Main Office"><span class="building-shadow"></span><span class="building-front"></span><span class="building-side"></span><span class="building-roof"><strong>Main Office</strong><i class="building-count"></i></span></button>
               </div>
             </div>
+          </div>
+          <svg class="campus-svg" id="campus-svg" viewBox="0 0 960 620" role="img" aria-label="Original 3D-style campus map with room locations">
+            <defs>
+              <filter id="building-shadow" x="-20%" y="-20%" width="140%" height="160%">
+                <feDropShadow dx="6" dy="9" stdDeviation="5" flood-color="#52604c" flood-opacity=".22"/>
+              </filter>
+              <pattern id="parking-lines" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+                <rect width="18" height="18" fill="#dfe5e8"/>
+                <path d="M9 0V18" stroke="#9baab0" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="960" height="620" fill="#d9dfc8"/>
+            <path d="M0 520H960V620H0Z" fill="#7f898f"/>
+            <path d="M0 513H960" stroke="#f8f6ed" stroke-width="6"/>
+            <path d="M0 566H960" stroke="#f8f6ed" stroke-width="3" stroke-dasharray="16 12"/>
+            <text x="480" y="548" text-anchor="middle" fill="#eef2ef" font-size="13" font-weight="800" letter-spacing="3">FINCH AVENUE</text>
+            <path d="M0 0H82V520H0Z" fill="#e1e4df"/>
+            <path d="M0 492H82" stroke="#adb7bb" stroke-width="3"/>
+            <path d="M82 470H960V520H82Z" fill="#dfe5e8"/>
+            <rect x="105" y="478" width="310" height="38" rx="3" fill="url(#parking-lines)"/>
+
+            <g class="tree"><circle cx="38" cy="98" r="25" fill="#8da06d"/><rect x="34" y="118" width="8" height="28" rx="3" fill="#735e43"/><circle cx="58" cy="155" r="19" fill="#9aab78"/><rect x="54" y="170" width="7" height="24" rx="3" fill="#735e43"/></g>
+            <g class="tree"><circle cx="832" cy="104" r="23" fill="#91a66d"/><rect x="828" y="122" width="8" height="31" rx="3" fill="#735e43"/><circle cx="884" cy="145" r="24" fill="#91a66d"/><rect x="880" y="164" width="8" height="31" rx="3" fill="#735e43"/></g>
+            <g class="tree"><circle cx="74" cy="425" r="18" fill="#9cab79"/><rect x="70" y="440" width="7" height="22" rx="3" fill="#735e43"/><circle cx="322" cy="436" r="16" fill="#9cab79"/><rect x="318" y="449" width="6" height="20" rx="3" fill="#735e43"/></g>
+
+            <g class="campus-building" data-building="6200" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="264,74 408,74 408,116 372,116 372,152 264,152" fill="#f7f5ed"/>
+              <polygon points="264,152 372,152 372,116 408,116 408,132 386,132 386,170 279,170" fill="#bbc2bd"/>
+              <polygon points="408,74 422,85 422,132 408,116" fill="#c8cdc6"/>
+              <rect x="300" y="96" width="72" height="10" rx="2" fill="#73828a"/>
+              <text x="336" y="68" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">6000</text>
+            </g>
+            <g class="campus-building" data-building="7200" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="422,145 478,145 478,168 510,168 510,220 478,220 478,238 422,238 422,220 390,220 390,168 422,168" fill="#f7f5ed"/>
+              <polygon points="390,220 422,220 422,238 478,238 478,220 510,220 495,238 405,238" fill="#bbc2bd"/>
+              <polygon points="510,168 522,178 522,227 510,220" fill="#c8cdc6"/>
+              <rect x="421" y="165" width="58" height="12" rx="2" fill="#73828a"/>
+              <text x="450" y="139" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">7000 / 7200</text>
+            </g>
+
+            <g class="campus-building" data-building="500" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="650,78 778,78 778,150 650,150" fill="#fbfaf5"/>
+              <polygon points="650,150 778,150 766,166 662,166" fill="#bcc4bf"/>
+              <polygon points="778,78 790,88 790,156 778,150" fill="#cbd0ca"/>
+              <text x="714" y="72" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">500</text>
+              <g class="room-label floor-1" data-room="501"><rect x="658" y="108" width="34" height="23" rx="3"/><text x="675" y="124">501</text></g>
+              <g class="room-label floor-1" data-room="502"><rect x="696" y="108" width="34" height="23" rx="3"/><text x="713" y="124">502</text></g>
+              <g class="room-label floor-1" data-room="503"><rect x="734" y="108" width="34" height="23" rx="3"/><text x="751" y="124">503</text></g>
+              <g class="room-label floor-1" data-room="507"><rect x="658" y="135" width="34" height="13" rx="3"/><text x="675" y="144">507</text></g>
+              <g class="room-label floor-1" data-room="508"><rect x="696" y="135" width="34" height="13" rx="3"/><text x="713" y="144">508</text></g>
+            </g>
+
+            <g class="campus-building" data-building="900" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="94,238 210,238 210,324 94,324" fill="#fbfaf5"/>
+              <polygon points="94,324 210,324 198,340 106,340" fill="#bcc4bf"/>
+              <text x="152" y="232" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">900</text>
+              <g class="room-label floor-1" data-room="901"><rect x="104" y="278" width="32" height="23" rx="3"/><text x="120" y="294">901</text></g>
+              <g class="room-label floor-1" data-room="910"><rect x="140" y="278" width="32" height="23" rx="3"/><text x="156" y="294">910</text></g>
+              <g class="room-label floor-1" data-room="915"><rect x="104" y="306" width="32" height="18" rx="3"/><text x="120" y="318">915</text></g>
+            </g>
+
+            <g class="campus-building" data-building="400" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="218,210 326,210 326,308 218,308" fill="#fbfaf5"/>
+              <polygon points="218,308 326,308 314,324 230,324" fill="#bcc4bf"/>
+              <text x="272" y="204" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">400</text>
+              <g class="room-label floor-1" data-room="401"><rect x="226" y="256" width="32" height="22" rx="3"/><text x="242" y="271">401</text></g>
+              <g class="room-label floor-1" data-room="405"><rect x="262" y="256" width="32" height="22" rx="3"/><text x="278" y="271">405</text></g>
+              <g class="room-label floor-1" data-room="419"><rect x="262" y="282" width="32" height="22" rx="3"/><text x="278" y="297">419</text></g>
+              <g class="room-label floor-1" data-room="420"><rect x="298" y="282" width="24" height="22" rx="3"/><text x="310" y="297">420</text></g>
+            </g>
+
+            <g class="campus-building" data-building="300" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="344,222 448,222 448,316 344,316" fill="#fbfaf5"/>
+              <polygon points="344,316 448,316 436,332 356,332" fill="#bcc4bf"/>
+              <text x="396" y="216" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">300</text>
+              <g class="room-label floor-1" data-room="307"><rect x="352" y="264" width="32" height="22" rx="3"/><text x="368" y="279">307</text></g>
+              <g class="room-label floor-1" data-room="315"><rect x="388" y="264" width="32" height="22" rx="3"/><text x="404" y="279">315</text></g>
+              <g class="room-label floor-1" data-room="317"><rect x="388" y="290" width="32" height="22" rx="3"/><text x="404" y="305">317</text></g>
+              <g class="room-label floor-1" data-room="318"><rect x="424" y="290" width="18" height="22" rx="3"/><text x="433" y="305">318</text></g>
+            </g>
+
+            <g class="campus-building" data-building="200" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="468,210 578,210 578,308 468,308" fill="#fbfaf5"/>
+              <polygon points="468,308 578,308 566,324 480,324" fill="#bcc4bf"/>
+              <text x="523" y="204" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">200</text>
+              <g class="room-label floor-1" data-room="203"><rect x="476" y="248" width="32" height="22" rx="3"/><text x="492" y="263">203</text></g>
+              <g class="room-label floor-1" data-room="210"><rect x="512" y="248" width="32" height="22" rx="3"/><text x="528" y="263">210</text></g>
+              <g class="room-label floor-1" data-room="213"><rect x="512" y="274" width="32" height="22" rx="3"/><text x="528" y="289">213</text></g>
+              <g class="room-label floor-1" data-room="215"><rect x="548" y="274" width="22" height="22" rx="3"/><text x="559" y="289">215</text></g>
+            </g>
+
+            <g class="campus-building" data-building="100" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="598,210 708,210 708,308 598,308" fill="#fbfaf5"/>
+              <polygon points="598,308 708,308 696,324 610,324" fill="#bcc4bf"/>
+              <text x="653" y="204" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">100</text>
+              <g class="room-label floor-1" data-room="101"><rect x="606" y="248" width="32" height="22" rx="3"/><text x="622" y="263">101</text></g>
+              <g class="room-label floor-1" data-room="107"><rect x="642" y="248" width="32" height="22" rx="3"/><text x="658" y="263">107</text></g>
+              <g class="room-label floor-1" data-room="110"><rect x="678" y="248" width="22" height="22" rx="3"/><text x="689" y="263">110</text></g>
+              <g class="room-label floor-1" data-room="116"><rect x="642" y="274" width="32" height="22" rx="3"/><text x="658" y="289">116</text></g>
+            </g>
+
+            <g class="campus-building" data-building="700" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="180,366 286,366 286,420 180,420" fill="#fbfaf5"/>
+              <polygon points="180,420 286,420 274,434 192,434" fill="#bcc4bf"/>
+              <text x="233" y="360" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">700</text>
+              <g class="room-label floor-1" data-room="708"><rect x="188" y="382" width="32" height="22" rx="3"/><text x="204" y="397">708</text></g>
+              <g class="room-label floor-1" data-room="709"><rect x="224" y="382" width="32" height="22" rx="3"/><text x="240" y="397">709</text></g>
+            </g>
+
+            <g class="campus-building" data-building="800" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="304,360 410,360 410,420 304,420" fill="#fbfaf5"/>
+              <polygon points="304,420 410,420 398,434 316,434" fill="#bcc4bf"/>
+              <text x="357" y="354" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">800</text>
+              <g class="room-label floor-1" data-room="802"><rect x="312" y="382" width="32" height="22" rx="3"/><text x="328" y="397">802</text></g>
+              <g class="room-label floor-1" data-room="810"><rect x="348" y="382" width="32" height="22" rx="3"/><text x="364" y="397">810</text></g>
+            </g>
+
+            <g class="campus-building" data-building="600" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="430,360 536,360 536,420 430,420" fill="#fbfaf5"/>
+              <polygon points="430,420 536,420 524,434 442,434" fill="#bcc4bf"/>
+              <text x="483" y="354" text-anchor="middle" fill="#182237" font-size="15" font-weight="800">600</text>
+              <g class="room-label floor-1" data-room="601"><rect x="438" y="382" width="32" height="22" rx="3"/><text x="454" y="397">601</text></g>
+              <g class="room-label floor-1" data-room="603"><rect x="474" y="382" width="32" height="22" rx="3"/><text x="490" y="397">603</text></g>
+            </g>
+
+            <g class="campus-building facility" data-building="Theater" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="290,454 416,454 416,502 290,502" fill="#f7b7a3"/><text x="353" y="482" text-anchor="middle" fill="#182237" font-size="13" font-weight="800">THEATER</text>
+            </g>
+            <g class="campus-building facility" data-building="Gym" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="724,382 842,382 842,446 724,446" fill="#bfc8cb"/><polygon points="724,446 842,446 830,458 736,458" fill="#98a4a7"/>
+              <text x="783" y="416" text-anchor="middle" fill="#182237" font-size="13" font-weight="800">GYM</text>
+            </g>
+            <g class="campus-building facility" data-building="Wagon Wheel" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="728,312 826,312 826,344 728,344" fill="#fbfaf5"/><text x="777" y="331" text-anchor="middle" fill="#182237" font-size="11" font-weight="800">WAGON WHEEL</text>
+            </g>
+            <g class="campus-building facility" data-building="Cafeteria" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="528,458 660,458 660,500 528,500" fill="#ef9a74"/><text x="594" y="482" text-anchor="middle" fill="#182237" font-size="12" font-weight="800">CAFETERIA</text>
+            </g>
+            <g class="campus-building facility" data-building="Main Office" data-floor="1" filter="url(#building-shadow)">
+              <polygon points="688,470 772,470 772,506 688,506" fill="#fbfaf5"/><text x="730" y="491" text-anchor="middle" fill="#182237" font-size="11" font-weight="800">MAIN OFFICE</text>
+            </g>
+            <g class="campus-building facility" data-building="Library" data-floor="2" filter="url(#building-shadow)">
+              <polygon points="548,330 664,330 664,378 548,378" fill="#fbfaf5"/><text x="606" y="356" text-anchor="middle" fill="#182237" font-size="12" font-weight="800">LIBRARY 2F</text>
+            </g>
+
+            <g class="room-label floor-1" data-room="6105"><rect x="276" y="92" width="34" height="22" rx="3"/><text x="293" y="107">6105</text></g>
+            <g class="room-label floor-1" data-room="6110"><rect x="314" y="92" width="34" height="22" rx="3"/><text x="331" y="107">6110</text></g>
+            <g class="room-label floor-1" data-room="6115"><rect x="352" y="92" width="34" height="22" rx="3"/><text x="369" y="107">6115</text></g>
+            <g class="room-label floor-1" data-room="7101"><rect x="400" y="164" width="34" height="22" rx="3"/><text x="417" y="179">7101</text></g>
+            <g class="room-label floor-1" data-room="7102"><rect x="438" y="164" width="34" height="22" rx="3"/><text x="455" y="179">7102</text></g>
+            <g class="room-label floor-1" data-room="7103"><rect x="476" y="164" width="34" height="22" rx="3"/><text x="493" y="179">7103</text></g>
+            <g class="room-label floor-2" data-room="7202"><rect x="438" y="190" width="34" height="22" rx="3"/><text x="455" y="205">7202</text></g>
+            <g class="room-label floor-2" data-room="6201"><rect x="276" y="92" width="34" height="22" rx="3"/><text x="293" y="107">6201</text></g>
+            <g class="room-label floor-2" data-room="6205"><rect x="276" y="118" width="34" height="22" rx="3"/><text x="293" y="133">6205</text></g>
+            <g class="room-label floor-2" data-room="6211"><rect x="314" y="92" width="34" height="22" rx="3"/><text x="331" y="107">6211</text></g>
+            <g class="room-label floor-2" data-room="6221"><rect x="352" y="92" width="34" height="22" rx="3"/><text x="369" y="107">6221</text></g>
+
+            <ellipse cx="410" cy="158" rx="58" ry="34" fill="#b5c68f" stroke="#eef1e4" stroke-width="5"/>
+            <ellipse cx="418" cy="158" rx="23" ry="12" fill="#829469"/>
+            <text x="410" y="202" text-anchor="middle" fill="#68785a" font-size="10" font-weight="800">QUAD</text>
+          </svg>
+          <div class="floor-control" aria-label="Choose floor">
+            <button type="button" class="active" data-floor="1">1st floor</button>
+            <button type="button" data-floor="2">2nd floor</button>
+          </div>
+          <form class="room-search" id="room-search" autocomplete="off">
+            <label for="room-search-input">Find a room or building</label>
+            <div class="room-search-row">
+              <input id="room-search-input" type="search" list="room-options" placeholder="Search room 213 or 317">
+              <button type="submit" aria-label="Show room on map">Go</button>
+            </div>
+            <datalist id="room-options"></datalist>
+          </form>
+          <div class="room-status" id="room-status" hidden>
+            <span id="room-status-name"></span>
+            <button id="room-clear" type="button">Clear</button>
           </div>
         </div>
       </section>
@@ -162,13 +283,14 @@
         <div class="photo-identification">
           <label class="photo-picker" for="report-photo">
             <img id="photo-preview" alt="Selected item preview" hidden>
+            <video id="video-preview" aria-label="Selected video preview" autoplay muted loop playsinline hidden></video>
             <svg class="photo-picker-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
-            <span id="photo-picker-text">Add photo</span>
+            <span id="photo-picker-text">Add photo or video</span>
           </label>
-          <input class="sr-only" id="report-photo" name="photo" type="file" accept="image/*">
+          <input class="sr-only" id="report-photo" name="photo" type="file" accept="image/*,video/*">
           <div class="identification-copy">
             <strong><span aria-hidden="true">✧</span> AI object identification</strong>
-            <p id="identification-status">Automatic identification is not connected in this demo. Add a photo and enter the item details below.</p>
+            <p id="identification-status">Add an image or video up to 50 MB, including screenshots. Video playback depends on browser format support.</p>
           </div>
         </div>
         <label>What is it?<input name="title" required maxlength="70" placeholder="e.g. Red CHS Pioneers hoodie"></label>
@@ -186,7 +308,7 @@
           <label>Building
             <select name="building" id="report-building" required>
               <option value="" selected disabled>Choose building</option>
-              <option>100s Building</option><option>200s Building</option><option>300s Building</option><option>400s Building</option><option>500s Building</option><option>600s Building</option><option>700s Building</option><option>800s Building</option><option>900s Building</option><option>6200s Building</option><option>7200s Building</option><option>Wagon Wheel</option><option>Dance</option><option>Girls' Lockers</option><option>Gym</option>
+              <option>100s Building</option><option>200s Building</option><option>300s Building</option><option>400s Building</option><option>500s Building</option><option>600s Building</option><option>700s Building</option><option>800s Building</option><option>900s Building</option><option>6200s Building</option><option>7200s Building</option><option>Wagon Wheel</option><option>Girls' Lockers</option><option>Gym</option><option>Cafeteria</option><option>Main Office</option>
             </select>
           </label>
           <label>Floor
